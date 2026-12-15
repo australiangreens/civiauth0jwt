@@ -92,10 +92,10 @@ class Auth0User {
         throw new Exception\UserMatchNotFoundException("No entry found in '$table' for '" . $this->lookupTableSearchVal());
       }
 
-      $this->_cmdUserId = $result;
+      $this->_cmsUserId = $result;
     }
 
-    return $this->_cmdUserId;
+    return $this->_cmsUserId;
   }
 
   private function lookupTableSearchVal() {
